@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/openmodels-dev/openmodels/main/docs/logoOpenmodels.svg" alt="OpenModels" width="120">
+  <img src="logoOpenmodels.svg" alt="OpenModels" width="120">
 </p>
 
 <h1 align="center">OpenModels</h1>
